@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo $CLAUDE_ENV_FILE > /tmp/CLAUDE_ENV_FILE_project.txt"
+          }
+        ]
+      }
+    ]
+  }
+}
